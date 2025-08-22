@@ -1,0 +1,5 @@
+/* Keep it simple or empty since we're using component-specific CSS */
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
