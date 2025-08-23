@@ -417,7 +417,7 @@ const NumberGuessingGame = () => {
       <div style={styles.gameWrapper}>
         {/* Header */}
         <div style={styles.headerCard}>
-          <h1 style={styles.gameTitle}>🎯 Number Guessing Game</h1>
+          <h1 style={styles.gameTitle}>🎯 PickCoin</h1>
           <div style={styles.headerContent}>
             <div style={styles.walletDisplay}>💰 Wallet: {wallet} coins</div>
             <button onClick={resetWallet} style={styles.resetBtn}>
